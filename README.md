@@ -1,1 +1,1 @@
-# ML-based-skill-gap-anamyzer
+# ML-based-skill-gap-analyzer
